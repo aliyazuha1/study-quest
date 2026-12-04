@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+study_quest.db
+study_quest.db-journal
